@@ -27,22 +27,17 @@ Financial institutions spend substantial resources operating outbound call cente
 
 ### Core Questions, Expected Answers & Benefits
 
-#### Research Question 1 (RQ1): Multivariate Profile Optimization
-- Question: What combinations of demographic and operational characteristics (job, education, marital status, contact month) yield the highest conversion rates?
-- Expected Form of Answer: Feature importance scores, decision tree split rules, and a ranked conversion rate matrix identifying top-performing customer segment combinations.
-- Benefit: Allows marketing teams to segment the customer base and prioritize high-conversion sub-demographics over low-conversion profiles.
-
-#### Research Question 2 (RQ2): Age Cohort Predictability & Variance
+#### Research Question 1 (RQ1): Age Cohort Predictability & Variance
 - Question: Which age brackets have the highest probability of subscription, and which bracket exhibits the highest variability (standard deviation) in conversion?
 - Expected Form of Answer: Mean conversion probability and standard deviation $\sigma$ across binned age cohorts (e.g., `<25`, `25–39`, `40–54`, `55–64`, `65+`), supported by ANOVA tests.
 - Benefit: Resolves whether young clients are high-variance/speculative leads while senior clients offer lower-volume but more predictable acceptance rates.
 
-#### Research Question 3 (RQ3): Existing Debt Burden vs. Propensity to Invest
+#### Research Question 2 (RQ2): Existing Debt Burden vs. Propensity to Invest
 - Question: Are individuals with existing credit liabilities (`housing` loan, personal `loan`, or both) significantly less likely to open a term deposit than debt-free clients?
 - Expected Form of Answer: Odds ratios (OR) derived from logistic regression and Chi-Square ($\chi^2$) tests of independence comparing conversion proportions across four debt permutations.
 - Benefit: Informs whether marketing should automatically exclude clients holding active debt commitments from term deposit campaigns.
 
-#### Research Question 4 (RQ4): Liquid Account Balance Thresholds
+#### Research Question 3 (RQ3): Liquid Account Balance Thresholds
 - Question: What is the quantitative relationship between a customer's liquid average yearly account `balance` and their probability of opening a term deposit?
 - Expected Form of Answer: Empirical CDF (Cumulative Distribution Function), logistic probability curves, and quartile conversion tables isolating critical balance tipping points.
 - Benefit: Establishes minimum balance thresholds for campaign targeting, preventing wasted outreach on capital-constrained accounts.
