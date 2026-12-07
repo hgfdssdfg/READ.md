@@ -57,14 +57,15 @@ Understanding how structural features—such as debt burden, liquid savings, and
 ---
 
 Results (Answers to the Questions)
+People over the age of 65 were 40% more likely to invest into a CD. 
+People with no active loan status are roughly twice as likely to invest into a CD.
+Type of loan does not have a significant impact of whether someone will invest into a CD.
+People who have higher liquid balances are more likely to invest into a CD.
 
 ---
 
 Conclusions
-
----
-
-Actions that need to be completed
+The investigation provided insight into how demographic characteristics and financial circumstances relate to customer subscription behavior. Understanding these relationships could help banks develop more targeted marketing strategies and allocate resources more effectively. 
 
 ---
 
