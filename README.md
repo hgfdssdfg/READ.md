@@ -52,22 +52,32 @@ Understanding how structural features—such as debt burden, liquid savings, and
 ---
 
 Results (Answers to the Questions)
-Question 1: Age Distribution
-  The team found that customers aged 65 and older had the highest likelihood of subscribing to a term deposit, followed in descending order by customers under 25, 55–64, 25–39, and 40–54.
-  
-        Table 1: Subscription rates
-  age group     count      conversion rate (%)                               
-  Under 25      809            25.59
-  25-39        22553           11.68
-  40-54        16143            9.08
-  55-64        4896            13.09
-  65+           810            42.10
-  
-Chi-Square test of independence results:
-  Chi-square: 991.9970762403948
-  P-value: 1.936096382992151e-213
-  Reject the null hypothesis.
-  See Figure 1 and 2 in child folder labeled "RESULTS" for visuals supporting these findings.
+## Results (Answers to the Questions)
+
+### Question 1: Age Distribution
+
+The team found that customers aged 65 and older had the highest likelihood of subscribing to a term deposit, followed in descending order by customers under 25, 55–64, 25–39, and 40–54.
+
+*Table 1. Subscription rates across customer age groups.*
+
+| Age Group | Count | Conversion Rate (%) |
+|-----------|------:|--------------------:|
+| Under 25  | 809   | 25.59 |
+| 25–39     | 22553 | 11.68 |
+| 40–54     | 16143 | 9.08  |
+| 55–64     | 4896  | 13.09 |
+| 65+       | 810   | 42.10 |
+
+**Chi-Square Test of Independence Results:**
+
+- Chi-square statistic: 991.997
+- P-value: 1.936 × 10⁻²¹³
+- Significance level: 0.05
+- Statistical decision: Reject the null hypothesis.
+
+The results indicate a statistically significant association between customer age group and term deposit subscription status.
+
+See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings.
 
 Question 2: Credit Liability Analysis
 Question 3: Liquid Balance Correlation
