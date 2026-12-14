@@ -77,12 +77,65 @@ The team found that customers aged 65 and older had the highest likelihood of su
 
 The results indicate a statistically significant association between customer age group and term deposit subscription status.
 
-See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings.
+See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings. These figures illustrate conversion rates and Pearson residuals, respectively.
 
-Question 2: Credit Liability Analysis
+### Question 2: Debt Status and Subscription Behavior
 
-Question 3: Liquid Balance Correlation
+The team found that individuals that had no outstanding loan balances are more likely to subscribe to a term deposit than those who did. Additionally, it was realized that the specific type of loan does not have significant effect on subscription likelihood.
 
+*Table 2. Subscription rates and odds ratios across debt groups.*
+
+| Debt Status | Count | Conversion Rate (%) | Odds Ratio |
+|-------------|------:|--------------------:|-----------:|
+| No Loans | 17204 | 18.22 | 1.000 |
+| Personal Loan Only | 2877 | 7.61 | 0.370 |
+| Housing Loan Only | 20763 | 8.04 | 0.393 |
+| Both Loans | 4367 | 6.07 | 0.290 |
+
+**Chi-Square Test of Independence Results:**
+
+- Chi-square statistic: 1157.945
+- Degrees of freedom: 3
+- P-value: 9.765 × 10⁻²⁵¹
+- Significance level: 0.05
+- Statistical decision: Reject the null hypothesis.
+
+The results indicate a statistically significant association between existing loan obligations and term deposit subscription status.
+
+**Odds Ratio Results:**
+
+Using customers without loans as the reference group, customers with personal loans only exhibited approximately 63.0% lower subscription odds, customers with housing loans only exhibited 60.7% lower subscription odds, and customers with both types of loans exhibited 71.0% lower subscription odds.
+
+See Figures 3, 4, and 5 in the RESULTS folder for visuals supporting these findings. These figures illustrate the conversion rates, odds ratios, and Pearson residuals, respectively.
+
+
+### Question 3: Account Balance and Subscription Behavior
+
+The team concluded that there is a positive linear relationship between liquid account balance and subscription likelihood. The groups with higher average balances had a a greater chance of subscribing to a term deposit compared to those with lower.
+
+*Table 3. Subscription rates across account balance quartiles.*
+
+| Balance Quartile | Account Balance Range (€) | Count | Conversion Rate (%) |
+|------------------|---------------------------|------:|--------------------:|
+| Q1 (Lowest) | -8,019 to 72 | 11317 | 7.24 |
+| Q2 | 73 to 448 | 11291 | 10.89 |
+| Q3 | 449 to 1,428 | 11306 | 12.52 |
+| Q4 (Highest) | 1,429 to 102,127 | 11297 | 16.15 |
+
+**Mean Account Balance and Standard Deviation Results:**
+
+*Table 4. Account balance statistics by subscription status.*
+
+| Subscription Status | Mean Balance (€) | Standard Deviation (€) |
+|---------------------|-----------------:|-----------------------:|
+| Subscribed | 1,804.27 | 3,501.10 |
+| Not Subscribed | 1,303.71 | 2,974.20 |
+
+Customers who subscribed exhibited an average account balance approximately 38.4% higher than those who did not subscribe. Subscribers also exhibited a higher standard deviation, indicating greater variability in their account balances.
+
+The increasing conversion rates across balance quartiles suggest a positive association between account balance and term deposit subscription behavior. However, the large standard deviations indicate considerable variability in account balances within both subscription groups.
+
+See Figures 6 and 7 in the RESULTS folder for visuals supporting these findings. These figures illustrate conversion rates across account balance quartiles and mean account balances with standard deviations, respectively.
 
 
 ---
