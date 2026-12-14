@@ -51,7 +51,6 @@ Understanding how structural features—such as debt burden, liquid savings, and
 
 ---
 
-Results (Answers to the Questions)
 ## Results (Answers to the Questions)
 
 ### Question 1: Age Distribution
