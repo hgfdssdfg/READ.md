@@ -143,6 +143,11 @@ Conclusions
 The investigation provided insight into how demographic characteristics and financial circumstances relate to customer subscription behavior. Understanding these relationships could help banks develop more targeted marketing strategies and allocate resources more effectively. 
 
 ---
+## Individual Reflections
+
+# Leo Fajardo:
+
+# Feodor Dronof
 
 References/Source files
  [UCI Bank Marketing ZIP](https://archive.ics.uci.edu/static/public/222/bank+marketing.zip)
