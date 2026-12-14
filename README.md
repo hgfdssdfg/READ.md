@@ -28,19 +28,19 @@ Financial institutions spend substantial resources operating outbound call cente
 ### Core Questions, Expected Answers & Benefits
 
 #### Research Question 1 (RQ1): Age Cohort Predictability & Variance
-- Question: Which age brackets have the highest probability of subscription, and which bracket exhibits the highest variability (standard deviation) in conversion?
-- Expected Form of Answer: Mean conversion probability and standard deviation $\sigma$ across binned age cohorts (e.g., `<25`, `25–39`, `40–54`, `55–64`, `65+`), supported by ANOVA tests.
-- Benefit: Resolves whether young clients are high-variance/speculative leads while senior clients offer lower-volume but more predictable acceptance rates.
+- Question: Which age brackets have the highest probability of subscription?
+- Method of Analysis: Customers were divided into five age groups, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize and compare subscription rates across the age groups. Additionally, a chi-square test of independence was performed to determine whether a statistically significant relationship existed between age group and subscription status.
+- Benefit: Provides insight on the best age group to target when conducting cold calls, which could lead to a higher overall conversion rate.
 
-#### Research Question 2 (RQ2): Existing Debt Burden vs. Propensity to Invest
-- Question: Are individuals with existing credit liabilities (`housing` loan, personal `loan`, or both) significantly less likely to open a term deposit than debt-free clients?
-- Expected Form of Answer: Odds ratios (OR) derived from logistic regression and Chi-Square ($\chi^2$) tests of independence comparing conversion proportions across four debt permutations.
-- Benefit: Informs whether marketing should automatically exclude clients holding active debt commitments from term deposit campaigns.
+#### Research Question 2 (RQ2): Existing Debt Burden vs. Probability of Investing
+- Question: Are individuals with existing credit liabilities (housing loan, personal loan, or both) significantly less likely to open a term deposit than debt-free clients?
+- Method of Analysis: Customers were categorized into four groups based on their housing and personal loan statuses. Subscription rates and odds ratios were calculated to compare the groups. The subscription rates were placed into a bar chart to visualize and compare across the four groups. Additionally, chi-square test of independence was performed to evaluate the statistical relationship between debt status and subscription behavior.
+- Benefit: Provides insight on the impact loan status of an individual has on the probability of them subscribing to a CD. If the impact is significant then the cold calls could cater towards the group with the highest conversion rate, increasing probability of success.
 
 #### Research Question 3 (RQ3): Liquid Account Balance Thresholds
-- Question: What is the quantitative relationship between a customer's liquid average yearly account `balance` and their probability of opening a term deposit?
-- Expected Form of Answer: Empirical CDF (Cumulative Distribution Function), logistic probability curves, and quartile conversion tables isolating critical balance tipping points.
-- Benefit: Establishes minimum balance thresholds for campaign targeting, preventing wasted outreach on capital-constrained accounts.
+- Question: What is the quantitative relationship between a customer's liquid average yearly account balancd and their probability of opening a term deposit?
+- Method of Analysis: Customer account balances were divided into four approximately equal-sized quartiles, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize the relationship between account balance and subscription behavior. Additionally, mean account balances and standard deviations were calculated and compared between subscribers and non-subscribers.
+- Benefit: helps to establishes minimum balance thresholds for campaign targeting based on results, leading to a higher likelihood of success.
 
 ---
 
@@ -52,10 +52,27 @@ Understanding how structural features—such as debt burden, liquid savings, and
 ---
 
 Results (Answers to the Questions)
-People over the age of 65 were 40% more likely to invest into a CD. 
-People with no active loan status are roughly twice as likely to invest into a CD.
-Type of loan does not have a significant impact of whether someone will invest into a CD.
-People who have higher liquid balances are more likely to invest into a CD.
+Question 1: Age Distribution
+  The team found that customers aged 65 and older had the highest likelihood of subscribing to a term deposit, followed in descending order by customers under 25, 55–64, 25–39, and 40–54.
+  
+        Table 1: Subscription rates
+  age group     count      conversion rate (%)                               
+  Under 25      809            25.59
+  25-39        22553           11.68
+  40-54        16143            9.08
+  55-64        4896            13.09
+  65+           810            42.10
+  
+Chi-Square test of independence results:
+  Chi-square: 991.9970762403948
+  P-value: 1.936096382992151e-213
+  Reject the null hypothesis.
+  See Figure 1 and 2 in child folder labeled "RESULTS" for visuals supporting these findings.
+
+Question 2: Credit Liability Analysis
+Question 3: Liquid Balance Correlation
+
+
 
 ---
 
