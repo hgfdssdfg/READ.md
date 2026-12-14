@@ -80,6 +80,7 @@ The results indicate a statistically significant association between customer ag
 See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings.
 
 Question 2: Credit Liability Analysis
+
 Question 3: Liquid Balance Correlation
 
 
