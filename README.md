@@ -145,9 +145,9 @@ The investigation provided insight into how demographic characteristics and fina
 ---
 ## Individual Reflections
 
-# Leo Fajardo:
+#### Leo Fajardo:
 
-# Feodor Dronof
+#### Feodor Dronof
 
 References/Source files
  [UCI Bank Marketing ZIP](https://archive.ics.uci.edu/static/public/222/bank+marketing.zip)
