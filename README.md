@@ -44,7 +44,7 @@ Financial institutions spend substantial resources operating outbound call cente
 #### Research Question 3 (RQ3): Liquid Account Balance Thresholds
 - Question: What is the quantitative relationship between a customer's liquid average yearly account balance and their probability of opening a term deposit?
 - Method of Analysis: Customer account balances were divided into four approximately equal-sized quartiles, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize the relationship between account balance and subscription behavior. Additionally, mean account balances and standard deviations were calculated and compared between subscribers and non-subscribers.
-- Benefit: Helps to establish minimum balance thresholds for campaign targeting based on results, leading to a higher likelihood of success.
+- Benefit: Provides insight into which account balance ranges are associated with higher subscription rates
 
 ---
 
