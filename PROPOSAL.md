@@ -20,13 +20,13 @@ By analyzing information collected during these campaigns, we hope to identify c
 
 ### Question 1: Customer Characteristics
 
-What characteristics are most related to the success of a call, and what combination of these characteristics has the highest success rate?
+What characteristics are most related to the success of a call?
 
 We propose comparing customer characteristics with subscription outcomes to identify the characteristics associated with the highest success rates and potentially improve campaign targeting.
 
-### Question 2: Age and Subscription Variability
+### Question 2: Age and Subscription 
 
-What age range is most likely to subscribe, and which age range exhibits the highest standard deviation?
+What age range is most likely to subscribe?
 
 We initially expect younger customers to exhibit greater variability and older customers to be more predictable, potentially with lower success rates. We propose using the age and subscription outcome columns to investigate this question.
 
