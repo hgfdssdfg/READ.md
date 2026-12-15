@@ -63,6 +63,3 @@ The following figures are preserved from the original proposal. They represent p
 
 ![Original preliminary loan and subscription outcome chart](figures/preliminary-page-4.png)
 
----
-
-*This document is a lightly edited Markdown conversion of the original project proposal. The proposed questions, methods, and preliminary figures are retained to document the initial project plan.*
