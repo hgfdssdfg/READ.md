@@ -53,8 +53,6 @@ We propose examining the balance column to determine whether account balance is 
 
 ## Preliminary Visualizations
 
-The following figures are preserved from the original proposal. They represent preliminary exploration rather than final project results.
-
 ### Subscription Outcomes and Age Distribution
 
 ![Original preliminary subscription outcome and age distribution charts](figures/preliminary-page-3.png)
