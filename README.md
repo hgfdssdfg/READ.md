@@ -80,7 +80,7 @@ The team found that customers aged 65 and older had the highest likelihood of su
 
 The results indicate a statistically significant association between customer age group and term deposit subscription status.
 
-See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings. The Pearson residual heatmap in Figure 2 demonstrates that customers aged 65 and older and customers under 25 exhibited higher subscription frequencies than expected under the null hypothesis.
+See Figures 1 and 2 in the FIGURES folder for visuals supporting these findings. The Pearson residual heatmap in Figure 2 demonstrates that customers aged 65 and older and customers under 25 exhibited higher subscription frequencies than expected under the null hypothesis.
 
 ### Question 2: Debt Status and Subscription Behavior
 
@@ -109,7 +109,7 @@ The results indicate a statistically significant association between existing lo
 
 Using customers without loans as the reference group, customers with personal loans only exhibited approximately 63.0% lower subscription odds, customers with housing loans only exhibited 60.7% lower subscription odds, and customers with both types of loans exhibited 71.0% lower subscription odds.
 
-See Figures 3, 4, and 5 in the RESULTS folder for visuals supporting these findings. The Pearson residual heatmap in Figure 5 illustrates that customers without existing loans exhibited substantially more subscriptions than expected, while all three groups with existing loans exhibited fewer than expected.
+See Figures 3, 4, and 5 in the FIGURES folder for visuals supporting these findings. The Pearson residual heatmap in Figure 5 illustrates that customers without existing loans exhibited substantially more subscriptions than expected, while all three groups with existing loans exhibited fewer than expected.
 
 
 ### Question 3: Account Balance and Subscription Behavior
@@ -138,7 +138,7 @@ Customers who subscribed exhibited an average account balance approximately 38.4
 
 The increasing conversion rates across balance quartiles suggest a positive association between account balance and term deposit subscription behavior. However, the large standard deviations indicate considerable variability in account balances within both subscription groups.
 
-See Figures 6 and 7 in the RESULTS folder for visuals supporting these findings. These figures illustrate conversion rates across account balance quartiles and mean account balances with standard deviations, respectively.
+See Figures 6 and 7 in the FIGURES folder for visuals supporting these findings. These figures illustrate conversion rates across account balance quartiles and mean account balances with standard deviations, respectively.
 
 
 ---
