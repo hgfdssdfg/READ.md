@@ -1,5 +1,5 @@
 # READ.md 
-# Bank Marketing Direct Campaign Optimization & Term Deposit Prediction
+# Bank Marketing Campaign Optimization & Term Deposit Subscription Analysis
 
 **Team Name:** Team 27  
 **Contributors:**  
@@ -23,7 +23,7 @@
 - Data Hygiene State: Semi-colon separated values (`;`). No explicit nulls, but frequent categorical `"unknown"` strings requiring encoding or imputation. Class distribution is heavily skewed/imbalanced (~11.7% `"yes"`, ~88.3% `"no"`).
 
 ### Motivation & Business Value
-Financial institutions spend substantial resources operating outbound call centers. Cold-calling entire client rolls leads to high operational overhead and customer contact fatigue. By analyzing historical contact logs, we can isolate demographic and financial patterns that drive conversion. Building predictive classifications enables the bank to prioritize high-propensity leads, reducing total call volume while maintaining or boosting deposit acquisition rates.
+Financial institutions spend substantial resources operating outbound call centers. Cold-calling entire client rolls leads to high operational overhead and customer contact fatigue. By analyzing historical contact logs, we can isolate demographic and financial patterns that drive conversion. Identifying customer characteristics associated with higher subscription rates could enable banks to prioritize potential customers, reducing call volume while maintaining or improving deposit acquisition rates.
 
 ### Core Questions, Expected Answers & Benefits
 
@@ -35,23 +35,23 @@ Financial institutions spend substantial resources operating outbound call cente
 - Benefit: Provides insight on the best age group to target when conducting cold calls, which could lead to a higher overall conversion rate.
 
 #### Research Question 2 (RQ2): Existing Debt Burden vs. Probability of Investing
-- Question: Are individuals with existing credit liabilities (housing loan, personal loan, or both) significantly less likely to open a term deposit than debt-free clients?
+- Question: How does the presence of existing housing and personal loans relate to a customer's likelihood of subscribing to a term deposit?
   
 - Method of Analysis: Customers were categorized into four groups based on their housing and personal loan statuses. Subscription rates and odds ratios were calculated to compare the groups. The subscription rates were placed into a bar chart to visualize and compare across the four groups. Additionally, chi-square test of independence was performed to evaluate the statistical relationship between debt status and subscription behavior. Similar to RQ1, a Pearson residual heatmap was generated to further interpret the chi-square results across the four debt categories.
   
 - Benefit: Provides insight on the impact loan status of an individual has on the probability of them subscribing to a CD. If the impact is significant then the cold calls could cater towards the group with the highest conversion rate, increasing probability of success.
 
 #### Research Question 3 (RQ3): Liquid Account Balance Thresholds
-- Question: What is the quantitative relationship between a customer's liquid average yearly account balancd and their probability of opening a term deposit?
+- Question: What is the quantitative relationship between a customer's liquid average yearly account balance and their probability of opening a term deposit?
 - Method of Analysis: Customer account balances were divided into four approximately equal-sized quartiles, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize the relationship between account balance and subscription behavior. Additionally, mean account balances and standard deviations were calculated and compared between subscribers and non-subscribers.
-- Benefit: Helps to establishes minimum balance thresholds for campaign targeting based on results, leading to a higher likelihood of success.
+- Benefit: Helps to establish minimum balance thresholds for campaign targeting based on results, leading to a higher likelihood of success.
 
 ---
 
 ## Introduction & Context of Project
 Direct marketing campaigns in retail banking face diminishing returns under mass-outreach models. The UCI Bank Marketing dataset presents a rich intersection of demographic markers, financial solvency metrics, and historical contact touchpoints collected across Portuguese banking operations during the 2008–2010 financial climate. 
 
-Understanding how structural features—such as debt burden, liquid savings, and age cohorts—govern an individual's decision to lock capital into a term deposit provides actionable leverage. Through exploratory data analysis, hypothesis testing, and multivariate classification, this project identifies optimal lead scoring rules to drive efficiency in customer acquisition.
+Understanding how structural features—such as debt burden, liquid savings, and age cohorts—govern an individual's decision to lock capital into a term deposit provides actionable leverage. Through exploratory data analysis and hypothesis testing, this project identifies demographic and financial characteristics associated with higher subscription rates to support more effective customer targeting.
 
 ---
 
@@ -114,7 +114,7 @@ See Figures 3, 4, and 5 in the FIGURES folder for visuals supporting these findi
 
 ### Question 3: Account Balance and Subscription Behavior
 
-The team identified a positive relationship between liquid account balance and subscription likelihood. The groups with higher average balances had a a greater chance of subscribing to a term deposit compared to those with lower.
+The team identified a positive relationship between liquid account balance and subscription likelihood. The groups with higher average balances had a greater chance of subscribing to a term deposit compared to those with lower.
 
 *Table 3. Subscription rates across account balance quartiles.*
 
@@ -163,7 +163,7 @@ I feel much more confident in my programming and computational analysis than I d
 I think that this is an excellent concluding assignment for this course. It is an effective combination, giving students the freedom to choose a dataset that could be catered to their own interests, while giving real world experience in analyzing a dataset, which is important for various companies and organizations. I believe that the lectures and assignments were very helpful in preparing us for this project, and having access to the lecture slides made it easy to revisit information covered throughout the course. Overall, I believe that this assignment was well designed and allowed students to apply what they learned throughout the semester while independently determining the most appropriate computational methods for analyzing their chosen dataset.
 
 #### Feodor Dronov:
-This whole project was a little different that the projects that I've done in the past. We had to basically create our own project using the things we learned in class. I think it was cool when we could apply what we learned in class to an actual data set that we had interest in. When doing the homework's, we would be given all the information that was necessary for the assignment, and we were given a method of applying or testing the given data. Here we found a random data set where we had to make sure we could answer our questions with it, then use different methods and or ways of analyzing the data to make it answer the questions that we need. I was surprised on the many different ways of solving the problem and all the different limitations to each of the tests. 
+This whole project was a little different than the projects that I've done in the past. We had to basically create our own project using the things we learned in class. I think it was cool when we could apply what we learned in class to an actual data set that we had interest in. When doing the homework's, we would be given all the information that was necessary for the assignment, and we were given a method of applying or testing the given data. Here we found a random data set where we had to make sure we could answer our questions with it, then use different methods and or ways of analyzing the data to make it answer the questions that we need. I was surprised on the many different ways of solving the problem and all the different limitations to each of the tests. 
 
 With the questions asked the thing I learned most was that people are scared of making risks. When we look at the age of people who subscribed we can see that people when young often the same financial backbone as someone may not have older may have. Same with the amount of money in these people's bank accounts. I guess people who do not have dispensable money laying around may be less likely to set some aside for the future. There were many more questions that we could have came up with like are these people with more money also older? If so our tests are a bit repetitive because it is roughly putting the same people into the same categories. Once we started answering these questions, i've come to realization that our models that we used were very low and shallow. To have a greater analysis on the behaviors of people who invest or are willing to spend money we would need to run these tests against each other to see if the highest categories for each question were the same people or not. 
 
