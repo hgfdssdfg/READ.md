@@ -29,12 +29,16 @@ Financial institutions spend substantial resources operating outbound call cente
 
 #### Research Question 1 (RQ1): Age Cohort Predictability & Variance
 - Question: Which age brackets have the highest probability of subscription?
-- Method of Analysis: Customers were divided into five age groups, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize and compare subscription rates across the age groups. Additionally, a chi-square test of independence was performed to determine whether a statistically significant relationship existed between age group and subscription status.
+  
+- Method of Analysis: Customers were divided into five age groups, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize and compare subscription rates across the age groups. Additionally, a chi-square test of independence was performed to determine whether a statistically significant relationship existed between age group and subscription status. A Pearson residual heatmap was also generated to visualize the differences between observed and expected subscription frequencies and identify which age groups contributed most to the chi-square statistic.
+  
 - Benefit: Provides insight on the best age group to target when conducting cold calls, which could lead to a higher overall conversion rate.
 
 #### Research Question 2 (RQ2): Existing Debt Burden vs. Probability of Investing
 - Question: Are individuals with existing credit liabilities (housing loan, personal loan, or both) significantly less likely to open a term deposit than debt-free clients?
-- Method of Analysis: Customers were categorized into four groups based on their housing and personal loan statuses. Subscription rates and odds ratios were calculated to compare the groups. The subscription rates were placed into a bar chart to visualize and compare across the four groups. Additionally, chi-square test of independence was performed to evaluate the statistical relationship between debt status and subscription behavior.
+  
+- Method of Analysis: Customers were categorized into four groups based on their housing and personal loan statuses. Subscription rates and odds ratios were calculated to compare the groups. The subscription rates were placed into a bar chart to visualize and compare across the four groups. Additionally, chi-square test of independence was performed to evaluate the statistical relationship between debt status and subscription behavior. Similar to RQ1, a Pearson residual heatmap was generated to further interpret the chi-square results across the four debt categories.
+  
 - Benefit: Provides insight on the impact loan status of an individual has on the probability of them subscribing to a CD. If the impact is significant then the cold calls could cater towards the group with the highest conversion rate, increasing probability of success.
 
 #### Research Question 3 (RQ3): Liquid Account Balance Thresholds
@@ -76,11 +80,11 @@ The team found that customers aged 65 and older had the highest likelihood of su
 
 The results indicate a statistically significant association between customer age group and term deposit subscription status.
 
-See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings. These figures illustrate conversion rates and Pearson residuals, respectively.
+See Figures 1 and 2 in the RESULTS folder for visuals supporting these findings. The Pearson residual heatmap in Figure 2 demonstrates that customers aged 65 and older and customers under 25 exhibited higher subscription frequencies than expected under the null hypothesis.
 
 ### Question 2: Debt Status and Subscription Behavior
 
-The team found that individuals that had no outstanding loan balances are more likely to subscribe to a term deposit than those who did. Additionally, it was realized that the specific type of loan does not have significant effect on subscription likelihood.
+The team found that individuals that had no outstanding loan balances are more likely to subscribe to a term deposit than those who did. Additionally, customers with only personal loans and those with only housing loans exhibited similar conversion rates.
 
 *Table 2. Subscription rates and odds ratios across debt groups.*
 
@@ -105,12 +109,12 @@ The results indicate a statistically significant association between existing lo
 
 Using customers without loans as the reference group, customers with personal loans only exhibited approximately 63.0% lower subscription odds, customers with housing loans only exhibited 60.7% lower subscription odds, and customers with both types of loans exhibited 71.0% lower subscription odds.
 
-See Figures 3, 4, and 5 in the RESULTS folder for visuals supporting these findings. These figures illustrate the conversion rates, odds ratios, and Pearson residuals, respectively.
+See Figures 3, 4, and 5 in the RESULTS folder for visuals supporting these findings. The Pearson residual heatmap in Figure 5 illustrates that customers without existing loans exhibited substantially more subscriptions than expected, while all three groups with existing loans exhibited fewer than expected.
 
 
 ### Question 3: Account Balance and Subscription Behavior
 
-The team concluded that there is a positive linear relationship between liquid account balance and subscription likelihood. The groups with higher average balances had a a greater chance of subscribing to a term deposit compared to those with lower.
+The team identified a positive relationship between liquid account balance and subscription likelihood. The groups with higher average balances had a a greater chance of subscribing to a term deposit compared to those with lower.
 
 *Table 3. Subscription rates across account balance quartiles.*
 
