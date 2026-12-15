@@ -27,7 +27,7 @@ Financial institutions spend substantial resources operating outbound call cente
 
 ### Core Questions, Expected Answers & Benefits
 
-#### Research Question 1 (RQ1): Age Cohort Predictability & Variance
+#### Research Question 1 (RQ1): Age Cohort Predictability
 - Question: Which age brackets have the highest probability of subscription?
   
 - Method of Analysis: Customers were divided into five age groups, and subscription rates were calculated for each group. The results were presented in a bar chart to visualize and compare subscription rates across the age groups. Additionally, a chi-square test of independence was performed to determine whether a statistically significant relationship existed between age group and subscription status. A Pearson residual heatmap was also generated to visualize the differences between observed and expected subscription frequencies and identify which age groups contributed most to the chi-square statistic.
@@ -145,7 +145,7 @@ See Figures 6 and 7 in the FIGURES folder for visuals supporting these findings.
 
 ## Conclusions
 
-The investigation provided insight into how demographic characteristics and financial circumstances relate to customer subscription behavior. Understanding these relationships could help banks develop more targeted marketing strategies and allocate resources more effectively. 
+The investigation provided insight into how demographic characteristics and financial circumstances relate to customer subscription behavior. Understanding these relationships could help banks develop more targeted marketing strategies and allocate resources more effectively. We were able to find that age does in fact have an impact on the likeliness of a subscription to a CD investment. There was a significant differences with the ages of people that were subscribing to the CD. We were also able to see that people with loans were less likely to subscribe. It did not make a difference what kind of load. When people had a loan of some sort, they were more likely to pass up on the CD. Then we could see that there was a linear progression with the amount of money that a person has to the rate of subscriptions. We were able to conclude that in our test we did someone who it ages 65+, has no loans and the most money is the most likely to subscribe to the CD that this bank was offering. 
 
 ---
 ## Individual Reflections
@@ -158,7 +158,13 @@ I feel much more confident in my programming and computational analysis than I d
 
 I think that this is an excellent concluding assignment for this course. It is an effective combination, giving students the freedom to choose a dataset that could be catered to their own interests, while giving real world experience in analyzing a dataset, which is important for various companies and organizations. I believe that the lectures and assignments were very helpful in preparing us for this project, and having access to the lecture slides made it easy to revisit information covered throughout the course. Overall, I believe that this assignment was well designed and allowed students to apply what they learned throughout the semester while independently determining the most appropriate computational methods for analyzing their chosen dataset.
 
-#### Feodor Dronof:
+#### Feodor Dronov:
+This whole project was a little different that the projects that I've done in the past. We had to basically create our own project using the things we learned in class. I think it was cool when we could apply what we learned in class to an actual data set that we had interest in. When doing the homework's, we would be given all the information that was necessary for the assignment, and we were given a method of applying or testing the given data. Here we found a random data set where we had to make sure we could answer our questions with it, then use different methods and or ways of analyzing the data to make it answer the questions that we need. I was surprised on the many different ways of solving the problem and all the different limitations to each of the tests. 
+
+With the questions asked the thing I learned most was that people are scared of making risks. When we look at the age of people who subscribed we can see that people when young often the same financial backbone as someone may not have older may have. Same with the amount of money in these people's bank accounts. I guess people who do not have dispensable money laying around may be less likely to set some aside for the future. There were many more questions that we could have came up with like are these people with more money also older? If so our tests are a bit repetitive because it is roughly putting the same people into the same categories. Once we started answering these questions, i've come to realization that our models that we used were very low and shallow. To have a greater analysis on the behaviors of people who invest or are willing to spend money we would need to run these tests against each other to see if the highest categories for each question were the same people or not. 
+
+This project opened my eyes a bit where I was able to see that my time in JMU is in my hands. I can either make the most of it or spend it on things that are not important. In this project I was able to see that implementing the things I learned in class is really easy and realistically I'm able to do in my free time. Maybe I write some code for another project of my own to do some research. As far as the feed back goes, I don't know how to improve on it but, I didn't really see how this class prepared me for anything engineering related. I wish it taught us how computational methods help engineers. 
+
 
 References/Source files
  [UCI Bank Marketing ZIP](https://archive.ics.uci.edu/static/public/222/bank+marketing.zip)
