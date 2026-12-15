@@ -47,7 +47,7 @@ We propose examining the balance column to determine whether account balance is 
 | Question | Associated features | Potential for an answer |
 | --- | --- | --- |
 | 1 | Age, job, marital status, education, default, balance, loan type, loan duration, call date | No — not identified as feasible in the original proposal. |
-| 2 | Age | Yes — proposed t-test comparing age averages and subscription outcomes. |
+| 2 | Age | Yes — proposed chi-squared to determine significance of age to likelihood of customers subscribing. |
 | 3 | Loan type | Yes — proposed chi-square test to investigate differences associated with housing and personal loans. |
 | 4 | Balance | Yes — investigate whether available funds are associated with subscription outcomes. |
 
