@@ -1,4 +1,3 @@
-# READ.md 
 # Bank Marketing Campaign Optimization & Term Deposit Subscription Analysis
 
 **Team Name:** Team 27  
